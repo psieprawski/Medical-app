@@ -27,6 +27,11 @@ Medical Appointment Booking App to przykładowa aplikacja React + TypeScript + V
 
 Projekt nie wykorzystuje backendu, Redux, Firebase ani bibliotek UI.
 
+## Wersjonowanie
+
+Aktualna wersja projektu: **0.1.0**. Numer wersji jest zapisany w polu
+`version` pliku `package.json` i używa formatu `MAJOR.MINOR.PATCH`.
+
 ## Uruchomienie
 
 Zainstaluj zaleznosci:
